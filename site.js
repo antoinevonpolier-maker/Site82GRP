@@ -67,8 +67,8 @@
   };
   const preparer = () => {
     document.querySelectorAll('.reveal').forEach(x => arrivee.observe(x));
-    photos = [...document.querySelectorAll('.gal-grid img')];
-    photos.forEach((img, i) => img.parentElement.addEventListener('click', () => { montrer(i); vue.classList.add('open'); }));
+    photos = [...document.querySelectorAll('.gal-grid img, .agrandir')];
+    photos.forEach((img, i) => (img.closest('.cell') || img).addEventListener('click', () => { montrer(i); vue.classList.add('open'); }));
     document.querySelectorAll('[data-video]').forEach(b => b.addEventListener('click', () => {
       couper();
       const f = document.createElement('iframe');
