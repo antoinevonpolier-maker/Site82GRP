@@ -1030,6 +1030,10 @@ canvas.hero-emblem { display: block; }
 .unes img:last-child { grid-column: 1 / 9; transform: rotate(-3deg); margin-top: 40px; }
 .fin { text-align: center; }
 .fin .btn { margin-top: 26px; }
+.chiffres { display: flex; flex-wrap: wrap; justify-content: center; gap: 26px 90px; margin: 40px 0 26px; }
+.chiffres p { margin: 0; font-size: 21px; color: #b9c2d3; }
+.chiffres b { display: block; font-family: var(--display); font-size: clamp(32px, 4.4vw, 54px); line-height: 1.2; white-space: nowrap; color: var(--gold-bright); }
+.chiffres i { font-family: "EB Garamond", serif; font-size: .5em; font-weight: 400; color: #e7ecf5; vertical-align: .16em; margin: 0 .2em; }
 .etapes { list-style: none; counter-reset: e; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px; margin: 44px 0 22px; padding: 0; }
 .etapes li { counter-increment: e; }
 .etapes li::before { content: counter(e); font-family: var(--display); font-size: 46px; font-weight: 700; line-height: 1; color: var(--gold-bright); }
