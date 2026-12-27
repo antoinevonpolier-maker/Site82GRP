@@ -1066,6 +1066,7 @@ canvas.hero-emblem { display: block; }
     .hero { padding-top: 100px; } .section { padding: 70px 0; }
 }
 .brand img { flex-shrink: 0; }
+.brand img.fox { border-radius: 0; box-shadow: none; border: 0; object-fit: contain; transform: scale(1.18); }
 @media (max-width: 385px) { .nav-links { gap: 12px; } .nav-links a { font-size: 11.5px; letter-spacing: .04em; } }
 @media (max-width: 760px) { .gal-grid.petites { margin-top: 10px; gap: 10px; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-rows: 112px; } .gal-grid.petites .cell { grid-column: span 1; } .petites .zoom { display: none; } }
 @media (max-width: 560px) { .gal-grid:not(.petites) .cell { grid-column: span 2; grid-row: auto; } .hero-kicker .bar { display: none; } }
