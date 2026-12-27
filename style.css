@@ -1060,11 +1060,13 @@ canvas.hero-emblem { display: block; }
   .nav .brand img { width: 36px; height: 36px; }
   .nav-links { gap: 18px; } .nav-links a { font-size: 13px; letter-spacing: .04em; white-space: nowrap; }
   .jeux { grid-template-columns: 1fr; gap: 46px; } .titre-rang { gap: 14px; margin: 40px 0 18px; font-size: 18px; }
-  .barre { gap: 18px 10px; } .barre b { margin-top: 7px; font-size: 14.5px; line-height: 1.2; } .barre span { display: none; } .barre.trois { gap: 12px; } .barre.trois b { font-size: 16px; }
+  .barre { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 18px; } .barre b { margin-top: 8px; font-size: 17.5px; } .barre span { font-size: 15.5px; } .barre.trois { gap: 12px; } .barre.trois b { font-size: 16px; }
   .note { margin: -8px 0 16px; font-size: 16px; } .chevs { gap: 8px; font-size: 16px; } .chevs img { width: 42px; }
   .etapes { grid-template-columns: minmax(0, 1fr); gap: 34px; }
     .hero { padding-top: 100px; } .section { padding: 70px 0; }
 }
+.brand img { flex-shrink: 0; }
+@media (max-width: 385px) { .nav-links { gap: 12px; } .nav-links a { font-size: 11.5px; letter-spacing: .04em; } }
 @media (max-width: 760px) { .gal-grid.petites { margin-top: 10px; gap: 10px; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-rows: 112px; } .gal-grid.petites .cell { grid-column: span 1; } .petites .zoom { display: none; } }
 @media (max-width: 560px) { .gal-grid:not(.petites) .cell { grid-column: span 2; grid-row: auto; } .hero-kicker .bar { display: none; } }
 /* animations coupées dans le système : on garde le logo, on enlève les apparitions au défilement */
