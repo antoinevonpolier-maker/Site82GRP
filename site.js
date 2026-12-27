@@ -81,8 +81,6 @@
         b.querySelector('[data-live=total]').textContent = d.approximate_member_count.toLocaleString('fr-FR');
         b.hidden = false; requestAnimationFrame(() => b.classList.add('show'));
       }).catch(() => {}));
-    // sur téléphone, les longues listes de décorations sont repliées
-    if (matchMedia('(max-width: 760px)').matches) document.querySelectorAll('.familles details').forEach(d => { d.open = false; });
     defile();
     window.poserPiece?.();
   };

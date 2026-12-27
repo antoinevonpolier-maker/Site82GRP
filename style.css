@@ -1010,29 +1010,18 @@ canvas.hero-emblem { display: block; }
 .unit .badge { margin-top: 0; }
 .deux { display: grid; grid-template-columns: 1fr minmax(0, 480px); gap: 70px; align-items: center; }
 .deux img { width: 100%; height: auto; }
-.honneur h3, .familles h3, .chevrons h3 { font-size: 21px; text-transform: uppercase; letter-spacing: .1em; color: var(--gold-bright); }
-.honneur { margin-top: 48px; padding: 30px; border: 1px solid rgba(201,162,74,.4); text-align: center; }
-.honneur > div { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; margin-top: 22px; }
-.honneur img, .ordres img { width: 100%; height: auto; border: 1px solid rgba(201,162,74,.5); }
-figure { margin: 0; }
-figcaption { margin-top: 10px; font-size: 18px; line-height: 1.3; color: #e7ecf5; }
-.familles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 40px 60px; margin-top: 48px; }
-.ordres { list-style: none; margin: 14px 0 0; padding: 0; }
-.ordres li { display: grid; grid-template-columns: 104px minmax(0, 1fr); gap: 18px; align-items: center; padding: 12px 0; border-top: 1px solid rgba(201,162,74,.18); }
-.ordres span { font-size: 17px; line-height: 1.35; color: #a6b0c2; }
-.ordres b { display: block; font-size: 20px; font-weight: 500; color: #fff; }
-.familles summary { list-style: none; pointer-events: none; }
-.familles summary::-webkit-details-marker { display: none; }
-.familles .ag { margin-top: 34px; }
-.note { margin: 8px 0 14px; font-size: 17px; color: #a6b0c2; }
-.agrafes { display: flex; flex-wrap: wrap; gap: 14px; margin: 0; }
+.titre-rang { display: flex; align-items: center; gap: 22px; margin: 54px 0 24px; font-size: 22px; text-transform: uppercase; letter-spacing: .1em; text-align: center; color: var(--gold-bright); }
+.titre-rang::before, .titre-rang::after { content: ""; flex: 1; height: 1px; background: rgba(201,162,74,.4); }
+.barre { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 30px 28px; text-align: center; }
+.barre.trois { grid-template-columns: repeat(3, minmax(0, 1fr)); max-width: 860px; margin: 0 auto; }
+.barre img { width: 100%; height: auto; border: 1px solid rgba(201,162,74,.5); }
+.barre b { display: block; margin-top: 10px; font-size: 20px; font-weight: 500; line-height: 1.25; color: #fff; }
+.barre span { display: block; margin-top: 2px; font-size: 17px; line-height: 1.3; color: #a6b0c2; }
+.note { margin: -12px 0 20px; text-align: center; font-size: 18px; font-style: italic; color: #a6b0c2; }
+.chevs { list-style: none; margin: 0 auto; padding: 0; max-width: 720px; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 16px; align-items: end; text-align: center; font-family: var(--display); font-weight: 600; font-size: 19px; color: #fff; }
+.chevs img { width: 58px; height: auto; margin: 0 auto 10px; }
+.agrafes { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; margin: 0; }
 .agrafes span { background: #c9a24a; color: #1c1206; padding: 7px 18px; box-shadow: inset 0 0 0 2px #c9a24a, inset 0 0 0 3px #1c1206; font-family: var(--display); font-weight: 600; font-size: 15px; letter-spacing: .1em; text-transform: uppercase; }
-.chevrons { margin-top: 48px; padding: 28px 30px 24px; background: #ece1c8; text-align: center; }
-.chevrons h3 { color: #2a1c12; }
-.chevrons p { margin: 4px 0 0; font-size: 18px; font-style: italic; color: #5a4632; }
-.chevrons > div { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 16px; align-items: end; margin-top: 18px; }
-.chevrons img { width: 62px; height: auto; margin: 0 auto; }
-.chevrons figcaption { color: #2a1c12; font-family: var(--display); font-weight: 600; }
 .gazette { grid-template-columns: minmax(0, 540px) 1fr; }
 .gazette > div:first-child { order: 2; }
 .unes { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); padding: 14px 0; }
@@ -1049,6 +1038,9 @@ figcaption { margin-top: 10px; font-size: 18px; line-height: 1.3; color: #e7ecf5
 .etapes a { display: inline-block; margin-top: 8px; font-size: 18px; color: var(--gold-bright); text-decoration: underline; text-underline-offset: 4px; }
 .autres { margin: 24px 0 0; font-style: italic; color: #a6b0c2; }
 .gal-grid { margin-top: 40px; }
+.gal-grid.petites { margin-top: 14px; grid-template-columns: repeat(6, minmax(0, 1fr)); grid-auto-rows: 240px; }
+.petites .cell { grid-column: span 2; }
+.petites .cell:nth-last-child(-n+2) { grid-column: span 3; }
 .trailer-frame { margin-top: 40px; }
 .trailer-placeholder { background-size: cover; background-position: center; width: 100%; border: 0; cursor: pointer; }
 .trailer-placeholder .play { background: rgba(6,14,31,.7); }
@@ -1063,15 +1055,13 @@ figcaption { margin-top: 10px; font-size: 18px; line-height: 1.3; color: #e7ecf5
   .nav .brand-txt, .nav-cta { display: none; }
   .nav .brand img { width: 36px; height: 36px; }
   .nav-links { gap: 18px; } .nav-links a { font-size: 13px; letter-spacing: .04em; white-space: nowrap; }
-  .jeux { grid-template-columns: 1fr; gap: 46px; } .familles { grid-template-columns: minmax(0, 1fr); gap: 0; }
-  .familles summary { display: flex; justify-content: space-between; align-items: center; padding: 18px 0; border-top: 1px solid rgba(201,162,74,.35); cursor: pointer; pointer-events: auto; }
-  .familles summary::after { content: '+'; font-size: 28px; line-height: 1; color: var(--gold-bright); }
-  .familles details[open] summary::after { content: '\2212'; }
-  .familles .ordres { margin: 0 0 16px; } .familles .ag { margin: 0; padding-top: 22px; border-top: 1px solid rgba(201,162,74,.35); }
+  .jeux { grid-template-columns: 1fr; gap: 46px; } .titre-rang { gap: 14px; margin: 40px 0 18px; font-size: 18px; }
+  .barre { gap: 18px 10px; } .barre b { margin-top: 7px; font-size: 14.5px; line-height: 1.2; } .barre span { display: none; } .barre.trois { gap: 12px; } .barre.trois b { font-size: 16px; }
+  .note { margin: -8px 0 16px; font-size: 16px; } .chevs { gap: 8px; font-size: 16px; } .chevs img { width: 42px; }
   .etapes { grid-template-columns: minmax(0, 1fr); gap: 34px; }
-  .honneur { padding: 22px 16px; } .honneur > div { gap: 12px; } .chevrons { padding: 22px 10px; } .chevrons > div { gap: 6px; } .chevrons img { width: 42px; } .chevrons figcaption, .honneur figcaption { font-size: 15px; }
-  .hero { padding-top: 100px; } .section { padding: 70px 0; }
+    .hero { padding-top: 100px; } .section { padding: 70px 0; }
 }
-@media (max-width: 560px) { .gal-grid .cell { grid-column: span 2; grid-row: auto; } .hero-kicker .bar { display: none; } }
+@media (max-width: 760px) { .gal-grid.petites { margin-top: 10px; gap: 10px; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-rows: 112px; } .gal-grid.petites .cell { grid-column: span 1; } .petites .zoom { display: none; } }
+@media (max-width: 560px) { .gal-grid:not(.petites) .cell { grid-column: span 2; grid-row: auto; } .hero-kicker .bar { display: none; } }
 /* animations coupées dans le système : on garde le logo, on enlève les apparitions au défilement */
 @media (prefers-reduced-motion: reduce) { .reveal { opacity: 1; transform: none; transition: none; } }
